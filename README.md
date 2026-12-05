@@ -4,6 +4,7 @@
 
 **Custom GLSL Shaders & Real-Time Three.js WebGL Botanical Sculpture**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-f5c542?style=for-the-badge&logo=githubpages&logoColor=000000)](https://fathima-roshini.github.io/3Dlumifora/)
 [![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
 [![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
 [![GLSL](https://img.shields.io/badge/GLSL-Custom_Shaders-f5c542?style=for-the-badge)](#)
